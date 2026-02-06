@@ -49,8 +49,10 @@ function clearCalc() {
 }
 
 function displayResult(result) {
-    let output = document.getElementById("output").innerHTML = String(result);
-
+    let output = document.getElementById("output") 
+    
+    output.innerHTML = String(result);
+    
     if (result < 0) {
         output.style.color = "red"
     } else {
